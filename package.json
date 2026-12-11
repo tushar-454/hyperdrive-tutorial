@@ -16,7 +16,7 @@
     "@opennextjs/cloudflare": "^1.19.6",
     "dotenv": "^17.4.2",
     "drizzle-orm": "^0.45.2",
-    "next": "16.2.5",
+    "next": "16.5.1",
     "pg": "^8.20.0",
     "postgres": "^3.4.9",
     "react": "^19.1.7",
